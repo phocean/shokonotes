@@ -106,3 +106,10 @@ html { scroll-padding-top: 96px; }
   header.site .brand img { width: 40px; height: 40px; border-radius: 9px; }
   html { scroll-padding-top: 120px; }
 }
+
+.sameauthor { margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line); }
+.sameauthor h2 { margin: 0 0 12px; font-size: 15px; font-weight: 600; color: var(--muted); }
+.sameauthor a.card { display: flex; align-items: center; gap: 14px; color: inherit; text-decoration: none; }
+.sameauthor a.card:hover strong { text-decoration: underline; }
+.sameauthor img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+.sameauthor span { display: block; color: var(--muted); font-size: 15px; margin-top: 2px; }
